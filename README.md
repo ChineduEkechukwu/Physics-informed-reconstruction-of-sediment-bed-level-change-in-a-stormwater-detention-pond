@@ -1,0 +1,2 @@
+# Physics-informed-reconstruction-of-sediment-bed-level-change-in-a-stormwater-detention-pond
+Code and notebooks for the analysis of bed level change at a temperature probe in a pond located at Chew Stoke (North Somerset, England), between two GNSS surveys (17.12.24 and 30.10.25). A PINN solves the 1-D heat equation in a 0.30 m sediment column. The analysis compares the PINN with 3 other baselines and with kriging of the GNSS field. 
